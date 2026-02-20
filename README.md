@@ -4,6 +4,27 @@ OpenClaw CLI 命令文档网站，提供完整的中英文双语命令参考。
 
 ---
 
+## 下载到本地
+
+### 使用 HTTPS 克隆
+```bash
+git clone https://github.com/xiaoamo22333/openclaw-docs-CLI-Guide.git
+cd openclaw-docs-CLI-Guide
+```
+
+### 使用 SSH 克隆
+```bash
+git clone git@github.com:xiaoamo22333/openclaw-docs-CLI-Guide.git
+cd openclaw-docs-CLI-Guide
+```
+
+### 安装依赖
+```bash
+bun install
+```
+
+---
+
 ## 技术栈
 
 | 技术 | 说明 |
